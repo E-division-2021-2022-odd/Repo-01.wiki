@@ -53,6 +53,13 @@ Table 1:List of identified functions
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/WhatsApp%20Image%202022-01-31%20at%201.20.42%20PM.jpeg)
 
 Pugh chart
-
-
-
+|Functions|Weights|Design 1|Design 2|Design 3|Design 4|
+|---------|-------|--------|--------|--------|--------|
+|Cost|8|++|--|DATUM|+|
+|Indication|6|++|+|DATUM|-|
+|Durability|6|++|+|DATUM|-|
+|Safety|9|+|++|DATUM|-|
+|Disply|8|++|+|DATUM|-|
+|+ve score||9|5|0|1
+|-ve score||0|2|0|4|
+|Total score|37|9|3|0|-3|
