@@ -47,7 +47,7 @@ Table 1:List of identified functions
 4.6.3 Concept 3
 
 4.6.4 Concept 4
-# PUGH CHART
+
 
 
 
