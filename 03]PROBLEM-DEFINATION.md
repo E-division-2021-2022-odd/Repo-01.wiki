@@ -3,7 +3,7 @@ NEED STATEMENT : Ganesh temple understands the difficulty of its priests in coun
 1.1) QUESTION AND ANSWERS
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |-----|---------|-------|---------|--------|----------|
-|1     |Size of the machine|Compact|YES|			
+|1     |What should be the size of the machine|Compact|YES|			
 |2     |Mode of functioning|Semi automatic|YES|			
 |3     |Cost of the machine|Rs 1000|   |     |YES|	
 |4     |Coin capacity|50 coins|       |      |YES|	
