@@ -55,8 +55,3 @@ Table 1:List of identified functions
 
 
 
-![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%203.jpeg)
-
-![](/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20SONALI.jpeg)
-
-![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20ABHISHEK.jpeg)
