@@ -41,10 +41,13 @@ Table 1:List of identified functions
 **4.6 Concept Generation**
 
 4.6.1 Concept 1
+![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%203.jpeg)
 
 4.6.2 Concept 2
+![](/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20SONALI.jpeg)
 
 4.6.3 Concept 3
+![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20ABHISHEK.jpeg)
 
 4.6.4 Concept 4
 
