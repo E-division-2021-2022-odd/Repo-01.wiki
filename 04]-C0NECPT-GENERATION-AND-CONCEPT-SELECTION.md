@@ -50,7 +50,6 @@ Table 1:List of identified functions
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20ABHISHEK.jpeg)
 
 4.6.4 Concept 4
-
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/WhatsApp%20Image%202022-01-31%20at%201.20.42%20PM.jpeg)
 
 
