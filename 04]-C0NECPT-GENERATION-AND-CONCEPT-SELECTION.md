@@ -1,6 +1,6 @@
 4.1 **Establishing Functions**
 
-Table 1:List of identified functios
+Table 1:List of identified functions
 |SI.NO|FUNCTIONS|
 |-----|---------|
 |1|Store the coins|
@@ -15,6 +15,7 @@ Table 1:List of identified functios
 
 
 4.4 **Sub Systems Identified** 
+
 
 1.Taking coins inside the machine
 
@@ -36,6 +37,7 @@ Table 1:List of identified functios
 
 
 
+
 **4.6 Concept Generation**
 
 4.6.1 Concept 1
@@ -45,5 +47,13 @@ Table 1:List of identified functios
 4.6.3 Concept 3
 
 4.6.4 Concept 4
+# PUGH CHART
 
 
+
+
+![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%203.jpeg)
+
+![](/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20SONALI.jpeg)
+
+![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20ABHISHEK.jpeg)
