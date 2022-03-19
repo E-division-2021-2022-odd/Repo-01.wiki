@@ -40,19 +40,27 @@ Table 1:List of identified functions
 
 **4.6 Concept Generation**
 
-4.6.1 Concept 1
+**4.6.1 Concept 1**
+
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%203.jpeg)
 
-4.6.2 Concept 2
+
+**4.6.2 Concept 2**
+
 ![](/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20SONALI.jpeg)
 
-4.6.3 Concept 3
+
+**4.6.3 Concept 3**
+
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/COIN%20COUNTING%20ABHISHEK.jpeg)
 
-4.6.4 Concept 4
+**4.6.4 Concept 4**
+
 ![](https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/WhatsApp%20Image%202022-01-31%20at%201.20.42%20PM.jpeg)
 
-Pugh chart
+
+**Pugh chart**
+
 |Functions|Weights|Design 1|Design 2|Design 3|Design 4|
 |---------|-------|--------|--------|--------|--------|
 |Cost|8|++|--|DATUM|+|
@@ -60,11 +68,15 @@ Pugh chart
 |Durability|6|++|+|DATUM|-|
 |Safety|9|+|++|DATUM|-|
 |Disply|8|++|+|DATUM|-|
-|+ve score||9|5|0|1
+|+ve score||9|5|0|1****
 |-ve score||0|2|0|4|
 |Total score|37|9|3|0|-3|
 
 
 
 
-https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/coin%20counting%20machine
+**CIRCUIT DIAGRAM**
+
+![image](https://user-images.githubusercontent.com/97247465/159125153-624c88dc-4f57-40c4-b1cd-486ebbb01770.png)
+
+
