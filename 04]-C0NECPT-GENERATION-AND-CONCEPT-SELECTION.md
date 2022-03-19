@@ -63,3 +63,8 @@ Pugh chart
 |+ve score||9|5|0|1
 |-ve score||0|2|0|4|
 |Total score|37|9|3|0|-3|
+
+
+
+
+https://github.com/E-division-2021-2022-odd/Repo-01/blob/main/coin%20counting%20machine
