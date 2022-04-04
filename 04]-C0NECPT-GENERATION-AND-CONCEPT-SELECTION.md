@@ -80,3 +80,47 @@ Table 1:List of identified functions
 ![image](https://user-images.githubusercontent.com/97247465/159125153-624c88dc-4f57-40c4-b1cd-486ebbb01770.png)
 
 
+
+
+
+
+
+
+***
+Circuit connection
+
+
+![](https://i.ibb.co/5sPQcLV/Screenshot-8.png)
+
+
+***
+3 D modeling 
+
+
+
+
+
+
+
+
+![](https://i.ibb.co/tCRfJ1s/Screenshot-13.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
